@@ -1,16 +1,16 @@
 # Workspace governance
 
-Use this guide when auditing, cleaning, reorganizing, or synchronizing multi-repository workspaces (such as `G:\Recomps e Mods`) so drift, orphan worktrees, duplicate tool binaries, bloated docs, and multi-agent collisions are caught automatically before edits begin.
+Use this guide when auditing, cleaning, reorganizing, or synchronizing multi-repository workspaces (such as `<workspace-root>`) so drift, orphan worktrees, duplicate tool binaries, bloated docs, and multi-agent collisions are caught automatically before edits begin.
 
 ## Automated gate
 
 Run the workspace's declarative governance audit in read-only mode before reorganizing folders, syncing branches, or preparing test builds:
 
 ```powershell
-pwsh -NoProfile -File "G:\Recomps e Mods\governance\Invoke-RecompAudit.ps1" -CheckConflicts
+pwsh -NoProfile -File "<workspace-root>\governance\Invoke-RecompAudit.ps1" -CheckConflicts
 ```
 
-Policy configuration lives in `G:\Recomps e Mods\governance\policy.json` (and operational guide in `GOVERNANCE.md`). To reuse the same script in another workspace (e.g., `D:\IA\Projects`), pass `-PolicyPath <custom-policy.json>`; optional keys `requiredExcludedPaths` (default `["android"]`), `docHealthFiles` (default `["README.md","ROADMAP.md","HANDOFF.md"]`), and `warnOnExtraBranches` (default `false`) adapt `G5`, `G4`, and `G1` without changing the script. The script exits `0` when zero `FAIL` findings occur and `1` otherwise.
+Policy configuration lives in `<workspace-root>\governance\policy.json` (and operational guide in `GOVERNANCE.md`). To reuse the same script in another workspace (e.g., `<workspace-root>`), pass `-PolicyPath <custom-policy.json>`; optional keys `requiredExcludedPaths` (default `["android"]`), `docHealthFiles` (default `["README.md","ROADMAP.md","HANDOFF.md"]`), and `warnOnExtraBranches` (default `false`) adapt `G5`, `G4`, and `G1` without changing the script. The script exits `0` when zero `FAIL` findings occur and `1` otherwise.
 
 | Rule | Check | Policy behavior |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ Policy configuration lives in `G:\Recomps e Mods\governance\policy.json` (and op
 - Run the governance self-test suite after changing `policy.json` or `Invoke-RecompAudit.ps1`:
 
 ```powershell
-pwsh -NoProfile -File "G:\Recomps e Mods\governance\Test-RecompAudit.ps1"
+pwsh -NoProfile -File "<workspace-root>\governance\Test-RecompAudit.ps1"
 ```
 
 ---

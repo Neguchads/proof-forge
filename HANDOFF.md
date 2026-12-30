@@ -7,9 +7,9 @@
 ## Confirmed
 
 - Public repository scaffold exists on main; package work is on development for review by pull request.
-- Package source is copied from Neguchads/agent-core/skills/proof-forge and will be checked for exact file parity.
+- All 95 package files match the source by SHA-256.
 - MIT license retains the upstream Superpowers copyright and permission notice.
 
 ## Next step
 
-Run git status --short --branch, inspect the staged diff, then push development and open a pull request to main.
+Pull request #1 is open from development to main. Fresh lint, benchmark, parity, and secret scan results are recorded in release/v1.0.0.md.
