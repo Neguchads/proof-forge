@@ -1,15 +1,16 @@
 # Handoff
 
 **Date:** 2026-12-30
-**Repository:** Neguchads/proof-forge
-**Working branch:** development
+**Repository:** `Neguchads/proof-forge`
+**Permanent branches:** `main`, `development`
 
 ## Confirmed
 
-- Public repository scaffold exists on main; package work is on development for review by pull request.
-- All 95 package files match the source by SHA-256.
-- MIT license retains the upstream Superpowers copyright and permission notice.
+- The public package contains the complete skill and 18 internal skills.
+- All 95 package files match the staged source by SHA-256.
+- `pf-lint` passes; `pf-benchmark` reports 65/65 structural wording points, not behavioral compliance.
+- The release notes and MIT attribution are included. No machine-specific absolute paths or secret-pattern matches remain.
 
 ## Next step
 
-Pull request #1 is open from development to main. Fresh lint, benchmark, parity, and secret scan results are recorded in release/v1.0.0.md.
+For future changes, work on `development`, rerun the package validators and public-content scan, then open a pull request to `main`. Keep `release/` notes and Git tags aligned with each version.
