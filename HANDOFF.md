@@ -7,7 +7,7 @@
 ## Confirmed
 
 - The public package contains the complete skill and 18 internal skills.
-- All 95 package files match the staged source by SHA-256.
+- 93 of 95 package files match the source byte-for-byte by SHA-256. Two references were adapted only to remove machine-specific paths: `skills/using-superpowers/references/manus-tools.md` and `skills/proof-records/references/workspace-governance.md`.
 - `pf-lint` passes; `pf-benchmark` reports 65/65 structural wording points, not behavioral compliance.
 - The release notes and MIT attribution are included. No machine-specific absolute paths or secret-pattern matches remain.
 
