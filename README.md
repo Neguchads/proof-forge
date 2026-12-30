@@ -1,6 +1,6 @@
 # Proof Forge
 
-Proof Forge is a unified agent skill for disciplined software work: clarify intent, plan changes, debug systematically, and verify outcomes with reproducible evidence. It combines workflow techniques derived from [obra/superpowers](https://github.com/obra/superpowers) with the evidence practices of `spec-to-proof`.
+Proof Forge is a unified agent skill for disciplined software work: clarify intent, plan changes, debug systematically, and verify outcomes with reproducible evidence. It combines upstream agent-workflow techniques with the evidence practices of `spec-to-proof`.
 
 ## Install
 
@@ -27,4 +27,4 @@ The lint checks package structure and links. The benchmark checks for required w
 
 ## License and attribution
 
-MIT. This package includes and adapts material from [Superpowers](https://github.com/obra/superpowers), licensed under MIT. The original copyright and permission notice are preserved in `LICENSE`.
+MIT. This package includes adapted upstream workflow material; see the attribution and full MIT notice in `LICENSE`.
